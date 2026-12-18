@@ -12,6 +12,14 @@ An exploratory Power BI and machine-learning project on survey-based diabetes in
 
 **Models compared:** Logistic regression, random forest and gradient boosting.
 
+## What the analysis found
+
+**Problem.** Survey indicators need to be compared before assuming any one variable can distinguish cases reliably.
+
+**Approach.** Explore health and lifestyle indicators in an analysis sample, compare Logistic Regression, Random Forest and Gradient Boosting on a stratified 80/20 split, and summarize those aggregate patterns in Power BI.
+
+**Evidence.** The stored run reports **0.831 ROC-AUC** for Gradient Boosting versus **0.827** for Logistic Regression. That small difference is a useful model-selection tradeoff, not evidence of a clinically better screening system. The data are observational and self-reported; no clinical validation was performed.
+
 ## Power BI report pages
 
 - Overview
