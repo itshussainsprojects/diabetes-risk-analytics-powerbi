@@ -4,6 +4,12 @@ An exploratory Power BI and machine-learning project on survey-based diabetes in
 
 **Portfolio by [Hussain Ali](https://github.com/itshussainsprojects)**
 
+## Project walkthrough
+
+The project uses survey indicators to compare observed outcome rates, then checks whether different models rank cases similarly. It keeps the results exploratory and does not treat a risk score as a diagnosis. The figure below is an original notebook output, not a Power BI screenshot.
+
+![Notebook chart: survey-based diabetes indicators by group](images/notebook-analysis-01.png)
+
 ## What it covers
 
 - Explore outcomes across age groups and self-reported health indicators.
