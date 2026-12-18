@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+.env
+.env.*
+*.csv
+*.xlsx
+*.pbix
+*.zip
+*.abf
+.pbi/
+data/
